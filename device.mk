@@ -34,6 +34,9 @@ PRODUCT_SYSTEM_PROPERTIES += \
 $(call soong_config_set,qtidisplay,pxlw_vendor_namespace,vendor/oneplus/astonc)
 $(call soong_config_set_bool,qtidisplay,pxlw_hw_iris7,true)
 
+# Fingerprint
+TARGET_HAS_UDFPS := true
+
 # IR
 $(call inherit-product, vendor/oneplus/ir/config.mk)
 
